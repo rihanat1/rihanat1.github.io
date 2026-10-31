@@ -105,9 +105,11 @@ languages:
 # ── Skills ─────────────────────────────────────────────────────────────
 skills:
   - category: "Frontend"
-    items: [HTML5, CSS3, JavaScript, React, Tailwind CSS, Responsive Design]
+    items: [HTML5, CSS3, JavaScript, TypeScript(currently learning) React, Tailwind CSS, Responsive Design]
+  - category: "Backend"
+    items: [MySQL, Database Design, MongoDB]
   - category: "Tools and Platforms"
-    items: [Git, GitHub, Figma, Vs Code, Netlify]
+    items: [Git, GitHub, Figma, Vs Code, Netlify, Surge]
 
 # ── Experience ─────────────────────────────────────────────────────────
 experience:
