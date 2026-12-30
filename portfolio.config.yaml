@@ -98,46 +98,23 @@ stats:
 # ── Languages ──────────────────────────────────────────────────────────
 # level options: Native | Fluent | Conversational | Basic
 languages:
-  - { name: "English",  level: "Fluent"        }
+  - { name: "English",  level: "Fluent" }
   - { name: "Yoruba",  level: "Native" }
-  - { name: "Turkish", level: "Basic"          }
+  - { name: "Turkish", level: "Basic" }
 
 # ── Skills ─────────────────────────────────────────────────────────────
 skills:
   - category: "Frontend"
-    items:
-      - HTML5
-      - CSS3
-      - JavaScript (ES6)
-      - React.js
-      - Tailwind CSS
-      - Vite
-      - Responsive Design
-      - REST API Integration (Axios)
+    items: [HTML5, CSS3, JavaScript (ES6), React.js, Tailwind CSS, Vite, Responsive Design, REST API Integration (Axios)]
 
   - category: "Backend & Databases"
-    items:
-      - MySQL
-      - SQL
-      - Database Design
-      - Node.js (currently learning)
-      - MongoDB (currently learning)
+    items: [MySQL, SQL, Database Design, Node.js (currently learning), MongoDB (currently learning)]
 
   - category: "Tools & Languages"
-    items:
-      - Git
-      - GitHub
-      - CLI
-      - VS Code
-      - Figma
-      - Netlify
-      - Python
+    items: [Git, GitHub, CLI, VS Code, Figma, Netlify, Python]
 
   - category: "Currently Learning"
-    items:
-      - TypeScript (self-directed)
-      - Node.js (expected January 2027)
-      - MongoDB (expected January 2027)
+    items: [TypeScript (self-directed), Node.js (expected January 2027), MongoDB (expected January 2027)]
 
 # ── Experience ─────────────────────────────────────────────────────────
 experience:
