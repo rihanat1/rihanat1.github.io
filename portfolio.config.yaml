@@ -105,20 +105,46 @@ languages:
 # ── Skills ─────────────────────────────────────────────────────────────
 skills:
   - category: "Frontend"
-    items: [HTML5, CSS3, JavaScript, TypeScript(currently learning) React, Tailwind CSS, Responsive Design]
-  - category: "Backend"
-    items: [MySQL, Database Design, MongoDB]
-  - category: "Tools and Platforms"
-    items: [Git, GitHub, Figma, Vs Code, Netlify, Surge]
+    items:
+      - HTML5
+      - CSS3
+      - JavaScript (ES6)
+      - React.js
+      - Tailwind CSS
+      - Vite
+      - Responsive Design
+      - REST API Integration (Axios)
+
+  - category: "Backend & Databases"
+    items:
+      - MySQL
+      - SQL
+      - Database Design
+      - Node.js (currently learning)
+      - MongoDB (currently learning)
+
+  - category: "Tools & Languages"
+    items:
+      - Git
+      - GitHub
+      - CLI
+      - VS Code
+      - Figma
+      - Netlify
+      - Python
+
+  - category: "Currently Learning"
+    items:
+      - TypeScript (self-directed)
+      - Node.js (expected January 2027)
+      - MongoDB (expected January 2027)
 
 # ── Experience ─────────────────────────────────────────────────────────
 experience:
   - company: "Zulfah"
     role: "Intern"
     period: "2026 – Present"
-    description: |
-      Currently interning at Zulfah, where I am being trained in frontend development fundamentals and working alongside the team to build practical skills. Beginning backend development training soon. Received a letter of recommendation for my commitment and progress.
- 
+    description:"Completed the frontend track, building responsive websites with React.js and Tailwind CSS, and earned the Frontend Development certificate (September 2026). Currently on the backend track. Finished MySQL and database design, now learning Node.js, with MongoDB next (to be completed January 2027)." 
 
 
 
